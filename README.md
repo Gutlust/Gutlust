@@ -4,5 +4,5 @@
 <img src="https://files.catbox.moe/p1picv.png" width="500">
 <p align="center">
 
-$\color{#CEA6A9}{\textsf{⠀𓏻ㅤ}}$ㅤ$\color{#7A6775}{\textsf{⠀𑄝}}$ㅤ<img src=" ⠀
+$\color{#CEA6A9}{\textsf{⠀𓏻ㅤ}}$ㅤ$\color{#7A6775}{\textsf{⠀𑄝ㅤ}}$ㅤ
 <br/>
