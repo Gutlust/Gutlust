@@ -4,5 +4,5 @@
 <img src="https://files.catbox.moe/p1picv.png" width="500">
 <p align="center">
 
-$\color{#DE84AA}{\textsf{⠀nev}}$ ⠀ ⠀
+$\color{#CEA6A9}{\textsf{⠀nev}}$ ⠀ ⠀
 <br/>
