@@ -16,5 +16,5 @@ $\color{#7A6775}{\textsf{offtab  ㅤ、 }}$ㅤ<img src="https://64.media.tumblr.
   $\color{#7A6775}{\textsf{𑣲  ㅤـــــــــﮩ٨ـ }}$ㅤ<img src="https://files.catbox.moe/enu454.png"> ㅤ
   $\color{#7A6775}{\textsf{𐦯  ㅤ.}}$
  <p align="center">
-<img src="https://files.catbox.moe/4ez596.png"width="25"> $\color{#7A6775}{\textsf{₊ㅤ˚}}$
+<img src="https://64.media.tumblr.com/69d3cd6b66e8fccee804de6ac585a25d/a0a761714d34e8fd-86/s75x75_c1/2ca4e0bc786e1fd6e9d966489a0166e481defadb.gifv"> $\color{#7A6775}{\textsf{₊ㅤ˚}}$
 ㅤ $\color{#FCE2ED}{\textsf{“ㅤ. .ㅤ𝘨𝘶𝘢𝘳𝘢𝘯𝘵𝘦𝘦𝘥 𝘵𝘰 𝒃𝒍𝒐𝒘 𝘺𝘰𝘶𝘳 𝒎𝒊𝒏𝒅ㅤ.ㅤ”}}$  
