@@ -1,5 +1,5 @@
 <div align="center">
- <img src="https://komarev.com/ghpvc/?username=Gutlust&color=C3919D&style=plasic&label=ˋ📸˚.">
+ <img src="https://komarev.com/ghpvc/?username=Gutlust&color=806B79&style=plasic&label=𝜗ৎ">
 <p align="center">
 <img src="https://files.catbox.moe/p1picv.png" width="500">
 <p align="center">
